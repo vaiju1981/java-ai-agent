@@ -16,7 +16,7 @@ duckdb = "1.2.0"
 # Managed via its BOM so all langchain4j-* modules stay version-aligned.
 langchain4j = "1.16.3"
 springboot = "4.1.0"
-postgresql = "42.7.11"
+postgresql = "42.7.12"
 anthropic = "2.34.0"
 openai = "4.41.0"
 testcontainers = "2.0.5"
